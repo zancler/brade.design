@@ -24,7 +24,7 @@
     }
     :root {
       --bg: #ffffff;
-      --fg: #161616;
+      --fg: #6b6a66;
       --muted: #6b6a66;
       color-scheme: light;
     }
@@ -49,7 +49,8 @@
     }
     p { color: var(--muted); max-width: 34em; }
     p + p { margin-top: 1.1em; }
-    p strong { color: var(--fg); font-weight: 400; }
+    a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
+    a:hover { text-decoration: none; }
     figure { margin-top: 56px; }
     video {
       display: block;
@@ -63,8 +64,8 @@
 <body>
   <main>
     <h1>Hello, I am Zander Brade</h1>
-    <p>I am a designer by trade. I lead the Brand and Products efforts at <strong>Handle</strong>, where we're building AI for local businesses. Previously, I worked at <strong>Monzo</strong> and <strong>Wunderlist</strong>, and ran a design consultancy for early stage companies.</p>
-    <p>I play on the right wing for <strong>Floirin FC</strong> and have a small football app I build on the side called <strong>Pitchside</strong>.</p>
+    <p>I am a designer. I lead the Brand and Products efforts at <a href="https://handle.inc">Handle</a>, where we're building AI for local businesses. Previously, I worked at <a href="https://monzo.com">Monzo</a> and <a href="https://wunderlist.com">Wunderlist (RIP)</a>, and ran a design consultancy for early stage founders.</p>
+    <p>I play in midfield for Floirin FC and have a small football app I build on the side called <a href="https://trypitchside.com">Pitchside</a>.</p>
     <figure>
       <video src="video.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
     </figure>
